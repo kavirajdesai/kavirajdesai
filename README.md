@@ -18,7 +18,7 @@
 
 > *"Data is the new oil — but only if you can refine it."*
 
-I'm a **Data Analyst** and currently a **Research & Data Analytics Intern at International Sibling Society (ISS)**, based in **Milledgeville, GA**. I recently earned my **Master's in Computer Science (GPA: 3.96/4.0)** from Sacred Heart University, Fairfield, CT.
+I'm a **Data Analyst** and currently a **Research & Data Analytics Intern at International Sibling Society (ISS)**, based in **Milledgeville, GA**. I recently earned my **Master's in Computer Science (GPA: 3.97/4.0)** from Sacred Heart University, Fairfield, CT.
 
 I specialize in transforming raw data into actionable insights through **SQL, Python, Power BI, data visualization, KPI analysis, and research**. At ISS, I'm gaining hands-on experience with platform analytics, data collection, dashboard development, user research, A/B testing, performance reporting, and data-driven decision-making.
 
@@ -130,7 +130,7 @@ My broader analytics experience spans **retail, finance, e-commerce, and nonprof
 
 | Degree | Institution | GPA | Year |
 |--------|-------------|-----|------|
-| M.S. Computer Science | Sacred Heart University, CT | 3.96 / 4.0 | 2024–2025 |
+| M.S. Computer Science | Sacred Heart University, CT | 3.97 / 4.0 | 2024–2025 |
 | B.E. Computer Engineering | CHARUSAT, Gujarat, India | 8.86 / 10 | 2020–2024 |
 
 ---
