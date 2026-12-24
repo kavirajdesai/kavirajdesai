@@ -78,6 +78,7 @@ My broader analytics experience spans **retail, finance, e-commerce, and nonprof
 
 | Project | Description | Stack |
 |--------|-------------|-------|
+| [🏨 Hotel Revenue Analytics](https://github.com/kavirajdesai/hotel-revenue-analytics) | Automated revenue pipeline on 10 years of simulated hotel data — data cleaning, MySQL star schema, daily flash & monthly Power BI dashboards | Python, Pandas, MySQL, SQLAlchemy, Power BI, DAX |
 | [📊 Power BI Capstone — Tailwind Traders](https://github.com/kavirajdesai/microsoft-powerbi-data-analyst-capstone) | End-to-end BI capstone — Excel prep, data modeling, DAX measures, executive dashboard & Power BI Service deployment | Power BI, DAX, Power Query, Python, Excel |
 | [🛒 Walmart Data Analysis](https://github.com/kavirajdesai/WALMART_DATA_ANALYSIS) | End-to-end analytics pipeline on 10K+ retail records — sales trends, profitability & customer behavior insights | Python, Pandas, NumPy, MySQL, SQLAlchemy |
 | [☁️ Loan Analytics — GCP Capstone](https://github.com/kavirajdesai/Google-CLoud-Capstone-Project) | Cloud-native fintech analytics on a $3B+ loan portfolio — outstanding loans, churn risk & regional performance | BigQuery, Looker Studio, GCP |
