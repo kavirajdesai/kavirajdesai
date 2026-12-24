@@ -6,7 +6,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kavirajdesai)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=kavirajdesai1171@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=kavirajdesai.jobs@gmail.com)
 [![PL-300 Certified](https://img.shields.io/badge/Microsoft_PL--300-Power_BI_Certified-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://learn.microsoft.com/en-gb/users/kavirajdesai-6611/credentials/certification/data-analyst-associate)
 [![Google Cloud Certified](https://img.shields.io/badge/Google_Cloud_Certified-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.credly.com/badges/fd80c420-c25d-4685-bbab-30333510ce5c)
 
@@ -18,7 +18,7 @@
 
 > *"Data is the new oil — but only if you can refine it."*
 
-I'm a **Data Analyst** and currently a **Research & Data Analytics Intern at International Sibling Society (ISS)**, based in **Milledgeville, GA**. I recently earned my **Master's in Computer Science (GPA: 3.97/4.0)** from Sacred Heart University, Fairfield, CT.
+I'm a **Data Analyst** and currently a **Research & Data Analytics Intern at International Sibling Society (ISS)**, based in **Tifton, GA**. I recently earned my **Master's in Computer Science (GPA: 3.97/4.0)** from Sacred Heart University, Fairfield, CT.
 
 I specialize in transforming raw data into actionable insights through **SQL, Python, Power BI, data visualization, KPI analysis, and research**. At ISS, I'm gaining hands-on experience with platform analytics, data collection, dashboard development, user research, A/B testing, performance reporting, and data-driven decision-making.
 
@@ -26,7 +26,7 @@ My broader analytics experience spans **retail, finance, e-commerce, and nonprof
 
 - 💼 **Research & Data Analytics Intern @ International Sibling Society (ISS)**
 - 🎓 M.S. Computer Science @ **Sacred Heart University** *(GPA: 3.96/4.0)*
-- 📊 **1+ year** of hands-on data analytics experience
+- 📊 **2+ year** of hands-on data analytics experience
 - 🏆 **Microsoft Certified PL-300** — Power BI Data Analyst Associate
 - ☁️ **Google Cloud Data Analytics** | **AWS Cloud Practitioner** Certified
 - 🐍 Working with **Python, SQL, Power BI, Tableau, Excel & Cloud Analytics**
