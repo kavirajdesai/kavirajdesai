@@ -103,12 +103,20 @@ My broader analytics experience spans **retail, finance, e-commerce, and nonprof
 - Support **A/B testing** and user experience optimization
 - Collaborate with cross-functional teams on **data-driven goals and performance tracking**
 
-### 📌 Data Analyst
-**Vinayak Computers** | Sep 2022 – Jul 2024
+### 📌 Data Analyst Intern
+**Asuitech Solution Inc.** | Aug 2026 – Sep 2026
 
-- SQL + Power BI dashboards
-- 5+ daily business users
-- Data pipeline design
+- Translated business requirements into **user stories** for an assigned sales analysis project
+- Cleaned data in **T-SQL** and designed a **star schema** data model
+- Built **Power BI dashboards with DAX measures** for sales trends and budget variance
+
+### 📌 Data Analyst
+**Detapent Inc.** | Jan 2026 – Jul 2026
+
+- Developed **Power BI dashboards** on operational and financial practice datasets
+- Applied **forecasting and statistical analysis** to training business cases
+- Earned the **Microsoft PL-300** certification during the program
+
 
 ### 📌 AI Trainer — Data & Analytics
 **Handshake AI Fellowship** | Sep 2025 – Oct 2025
@@ -123,6 +131,13 @@ My broader analytics experience spans **retail, finance, e-commerce, and nonprof
 - Data Structures & Algorithms (C++)
 - Visual Basic (.NET)
 - Mentored 20+ students
+
+### 📌 Data Analyst
+**Vinayak Computers** | Sep 2022 – Jul 2024
+
+- SQL + Power BI dashboards
+- 5+ daily business users
+- Data pipeline design
 
 ---
 
