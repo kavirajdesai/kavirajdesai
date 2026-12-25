@@ -25,7 +25,7 @@ I specialize in transforming raw data into actionable insights through **SQL, Py
 My broader analytics experience spans **retail, finance, e-commerce, and nonprofit/global-impact initiatives**, with projects ranging from end-to-end data pipelines to interactive BI dashboards and cloud-based analytics.
 
 - 💼 **Research & Data Analytics Intern @ International Sibling Society (ISS)**
-- 🎓 M.S. Computer Science @ **Sacred Heart University** *(GPA: 3.96/4.0)*
+- 🎓 M.S. Computer Science @ **Sacred Heart University** *(GPA: 3.97/4.0)*
 - 📊 **2+ year** of hands-on data analytics experience
 - 🏆 **Microsoft Certified PL-300** — Power BI Data Analyst Associate
 - ☁️ **Google Cloud Data Analytics** | **AWS Cloud Practitioner** Certified
